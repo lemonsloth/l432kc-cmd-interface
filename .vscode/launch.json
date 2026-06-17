@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "executable": "build/firmware.elf",
+            "configFiles": [
+                "interface/stlink.cfg",
+                "target/STM32l4x.cfg"
+            ],
+            "svdFile": "STM32L432.svd",
+            "runToEntryPoint": "main",
+            "showDevDebugOutput": "raw"
+        }
+    ]
+}
